@@ -1,0 +1,20 @@
+format = 4
+id = "https://github.com"
+version = "2.0.0"
+
+[info]
+name = "AetherForge"
+description = "Native C++ core and balanced 3D magical-tech artifacts for Bedrock."
+tags = ["gameplay", "addon"]
+logo = "https://githubusercontent.com"
+
+[[variants.""]]
+side = "client"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://github.com"]
+
+[[variants."".assets.place]]
+src = "libaetherforge.so"
+dest = "mods/libaetherforge.so"
